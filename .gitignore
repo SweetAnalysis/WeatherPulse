@@ -1,0 +1,17 @@
+# Gradle 
+.gradle/
+build/
+**/build/
+.kotlin/
+*.apk
+*.aab
+
+# Machine-specific paths and IDE settings
+local.properties
+.vscode/
+.idea/
+*.iml
+
+# OS files
+Thumbs.db
+desktop.ini
